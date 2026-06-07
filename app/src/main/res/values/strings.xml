@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Electricity Bill Estimator</string>
+    <string name="title_history">Bill History</string>
+    <string name="title_detail">Bill Details</string>
+    <string name="title_about">About</string>
+
+    <!-- Main Activity -->
+    <string name="label_month">Select Month</string>
+    <string name="label_units">Electricity Units Used (kWh)</string>
+    <string name="label_rebate">Rebate Percentage</string>
+    <string name="hint_units">Enter units (1 – 1000 kWh)</string>
+    <string name="btn_calculate">Calculate &amp; Save</string>
+    <string name="btn_view_history">View Bill History</string>
+    <string name="btn_about">About</string>
+    <string name="label_total_charges">Total Charges:</string>
+    <string name="label_final_cost">Final Cost (After Rebate):</string>
+    <string name="result_placeholder">—</string>
+    <string name="instruction_title">How to Use</string>
+    <string name="instruction_text">1. Select the month from the dropdown.\n2. Enter the number of electricity units used (between 1 and 1000 kWh).\n3. Choose the rebate percentage (0%–5%) using the slider.\n4. Tap \"Calculate &amp; Save\" to compute and store the bill.\n5. Tap \"View Bill History\" to see all saved records.</string>
+
+    <!-- Months -->
+    <string-array name="months_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+
+    <!-- Errors -->
+    <string name="error_empty_units">Please enter the number of units used.</string>
+    <string name="error_invalid_units">Units must be between 1 and 1000 kWh.</string>
+    <string name="error_no_records">No records found. Calculate and save a bill first.</string>
+
+    <!-- History Activity -->
+    <string name="label_month_cost">Month — Final Cost</string>
+
+    <!-- Detail Activity -->
+    <string name="label_month_detail">Month:</string>
+    <string name="label_units_detail">Units Used (kWh):</string>
+    <string name="label_total_detail">Total Charges:</string>
+    <string name="label_rebate_detail">Rebate:</string>
+    <string name="label_final_detail">Final Cost:</string>
+    <string name="btn_update">Update Record</string>
+    <string name="btn_delete">Delete Record</string>
+    <string name="confirm_delete">Are you sure you want to delete this record?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="record_updated">Record updated successfully.</string>
+    <string name="record_deleted">Record deleted successfully.</string>
+
+    <!-- About Activity -->
+    <string name="about_fullname">NIK AMAR ASHRAF BIN NIK YUSOFF</string>
+    <string name="about_student_id">Student ID: 2025301377</string>
+    <string name="about_course">Course: MOBILE TECHNOLOGY AND DEVELOPMENT</string>
+    <string name="about_copyright">© 2024 Nik Amar Ashraf Bin Nik Yusoff. All rights reserved.</string>
+    <string name="about_github_label">Application Website (GitHub):</string>
+    <string name="about_github_url">https://github.com/Nikamarrrrrr/ElectricityEstimatorPro.git</string>
+    <string name="about_github_display">https://github.com/Nikamarrrrrr/ElectricityEstimatorPro.git</string>
+    <string name="about_instruction_title">How to Use the App</string>
+    <string name="about_instruction_text">1. On the main screen, select the billing month from the dropdown menu.\n\n2. Enter the total electricity units consumed (kWh) in the input field. The value must be between 1 and 1000 kWh.\n\n3. Adjust the rebate slider to set the rebate percentage (0% to 5%).\n\n4. Tap \"Calculate &amp; Save\" to compute the total charges and final cost. The results will be displayed on the same screen and automatically saved to the database.\n\n5. Tap \"View Bill History\" to see a list of all saved bills. Each entry shows the month and final cost.\n\n6. Tap any entry in the history list to view full details, edit the record, or delete it.</string>
+    <string name="saved_successfully">Bill saved successfully!</string>
+</resources>
